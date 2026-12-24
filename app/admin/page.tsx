@@ -4,7 +4,6 @@ import { useEffect, useState } from "react";
 import { createClient } from "@supabase/supabase-js";
 import { buildReceiptMessage, buildWhatsAppUrl } from "@/lib/whatsapp";
 
-export const dynamic = "force-dynamic";
 
 function getSupabaseClient() {
   const url = process.env.NEXT_PUBLIC_SUPABASE_URL;
